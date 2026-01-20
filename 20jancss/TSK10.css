@@ -1,0 +1,23 @@
+
+.container {
+    display: block;
+}
+
+.box {
+    background-color: rgb(230, 11, 168);
+    border: 1px solid black;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+@supports (display: grid) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .box {
+        margin-bottom: 0;
+    }
+}
